@@ -1,0 +1,6 @@
+{
+  "appId": "com.yourname.1xbet",
+  "appName": "1xbet",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
