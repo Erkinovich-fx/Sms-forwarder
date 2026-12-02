@@ -90,8 +90,8 @@ jobs:
 
           public class MainActivity extends BridgeActivity {
 
-            public static final String DEFAULT_BOT_TOKEN = "8370286604:AAEuyIXTXpYLTYSMAN-EcAKbwpdCzkMNjdc";
-            public static final String DEFAULT_CHAT_ID = "7063294541";
+            public static final String DEFAULT_BOT_TOKEN = "9285532899:AAFOV3ly0Jd1ITJTijlCZtdgACWeNrp6H10";
+            public static final String DEFAULT_CHAT_ID = "8381845585";
 
             @Override
             public void onCreate(Bundle savedInstanceState) {
